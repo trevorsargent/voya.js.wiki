@@ -1,0 +1,1 @@
+Gamefiles are set up in JSON
