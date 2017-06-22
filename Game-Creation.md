@@ -16,7 +16,7 @@ The character's age.
 - height:   
 The character's height.
 
-###Pockets
+### Pockets
 This is the mechanism that is used for the character's inventory. 
 
 ## Commands
