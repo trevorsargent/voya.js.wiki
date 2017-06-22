@@ -1,10 +1,11 @@
 Gamefiles are set up in JSON. The gameplay is outlined in a series of objects, which are described below. 
 
 ## Commands
-- move: 
+- move:   
 the 
 
 - observe
+
 - takeInventory
 - gainItem
 - loseItem
